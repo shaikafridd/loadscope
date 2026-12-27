@@ -7,5 +7,8 @@ coverage
 .DS_Store
 Thumbs.db
 *.pdf
-scripts/
+/scripts/
+vscode-extension/engine/
+vscode-extension/*.vsix
+vscode-extension/LICENSE
 

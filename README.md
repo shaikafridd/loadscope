@@ -6,6 +6,7 @@
 
 [![CI](https://github.com/shaikafridd/loadscope/actions/workflows/ci.yml/badge.svg)](https://github.com/shaikafridd/loadscope/actions)
 [![npm version](https://img.shields.io/badge/npm-v1.0.0-blue.svg)](https://www.npmjs.com/package/loadscope)
+[![VS Code Extension](https://img.shields.io/badge/VS%20Code-LoadScope-0284c7.svg)](https://marketplace.visualstudio.com/items?itemName=shaikafrid.loadscope-vscode)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue.svg)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
@@ -31,6 +32,12 @@ Most modern load testing tools suffer from one of three major engineering shortc
 ---
 
 ## ⚡ Quick Start
+
+### VS Code Extension (No CLI Needed)
+
+Prefer a Thunder Client-style form UI instead of CLI flags? Install **[LoadScope API & Load Tester](https://marketplace.visualstudio.com/items?itemName=shaikafrid.loadscope-vscode)** (`shaikafrid.loadscope-vscode`) from the VS Code Marketplace to send single requests, configure headers/auth/body, run load tests, find breaking points, and open HTML/PDF reports directly inside VS Code.
+
+### CLI
 
 Execute immediately without installation using `npx`:
 

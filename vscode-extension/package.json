@@ -1,0 +1,127 @@
+{
+  "name": "loadscope-vscode",
+  "displayName": "LoadScope API & Load Tester",
+  "description": "Thunder Client-style HTTP request builder powered by LoadScope: send single requests, run load tests with Coordinated Omission correction, find breaking points, and export HTML/PDF reports.",
+  "version": "0.1.0",
+  "publisher": "shaikafrid",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shaikafridd/loadscope.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shaikafridd/loadscope/issues"
+  },
+  "homepage": "https://github.com/shaikafridd/loadscope#readme",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "keywords": [
+    "load-testing",
+    "api-client",
+    "http",
+    "benchmark",
+    "performance",
+    "stress-testing",
+    "breaking-point",
+    "thunder-client"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Testing",
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onView:loadscope.sidebar",
+    "onCommand:loadscope.newRequest"
+  ],
+  "scripts": {
+    "prepare-engine": "node scripts/prepare-package.js",
+    "vscode:prepublish": "npm run prepare-engine"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "log-update": "^6.0.0",
+    "pdfkit": "^0.15.0",
+    "picocolors": "^1.1.0",
+    "undici": "^6.19.0",
+    "yaml": "^2.4.0",
+    "zod": "^3.23.0"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "loadscope-activity",
+          "title": "LoadScope",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "loadscope-activity": [
+        {
+          "id": "loadscope.sidebar",
+          "name": "LoadScope"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "loadscope.newRequest",
+        "title": "LoadScope: New Request",
+        "icon": "$(add)"
+      },
+      {
+        "command": "loadscope.openRequest",
+        "title": "Open Request"
+      },
+      {
+        "command": "loadscope.deleteSaved",
+        "title": "Delete Saved Request",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "loadscope.clearHistory",
+        "title": "LoadScope: Clear History",
+        "icon": "$(clear-all)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "loadscope.newRequest",
+          "when": "view == loadscope.sidebar",
+          "group": "navigation@1"
+        },
+        {
+          "command": "loadscope.clearHistory",
+          "when": "view == loadscope.sidebar",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "loadscope.deleteSaved",
+          "when": "view == loadscope.sidebar && viewItem == savedRequest",
+          "group": "inline"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "LoadScope",
+      "properties": {
+        "loadscope.distPath": {
+          "type": "string",
+          "default": "",
+          "description": "Optional path to LoadScope's compiled dist/index.js to override the bundled engine."
+        }
+      }
+    }
+  }
+}

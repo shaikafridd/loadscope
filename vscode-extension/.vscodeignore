@@ -1,0 +1,7 @@
+.vscode/**
+.vscode-test/**
+scripts/**
+*.vsix
+*.map
+.DS_Store
+Thumbs.db
