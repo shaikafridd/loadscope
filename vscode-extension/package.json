@@ -2,7 +2,7 @@
   "name": "loadscope-vscode",
   "displayName": "LoadScope API & Load Tester",
   "description": "Thunder Client-style HTTP request builder powered by LoadScope: send single requests, run load tests with Coordinated Omission correction, find breaking points, and export HTML/PDF reports.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "shaikafrid",
   "license": "MIT",
   "icon": "media/icon.png",
